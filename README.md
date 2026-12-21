@@ -697,6 +697,7 @@ Tools that help connect AI models, agents, and developer tooling for faster work
 - [outsource-mcp](https://github.com/gwbischof/outsource-mcp) — Allows one AI agent to delegate specific tasks to other specialized AI models such as OpenAI or Gemini.
 - [make-mcp-server](https://github.com/integromat/make-mcp-server) — Converts Make (Integromat) automation scenarios into AI agent-callable tools.
 - [mcp-graphql-forge](https://github.com/UnitVectorY-Labs/mcp-graphql-forge) — Exposes curated GraphQL queries as modular MCP tools for structured data access.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
